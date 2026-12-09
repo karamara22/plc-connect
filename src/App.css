@@ -1,0 +1,202 @@
+.container {
+    max-width: 600px;
+    margin: 60px auto;
+    padding: 20px;
+}
+
+.header {
+    margin-bottom: 30px;
+}
+
+.header h1 {
+    font-size: 32px;
+    margin: 0 0 8px;
+}
+
+.header p {
+    color: #9ca3af;
+    margin: 0;
+}
+
+.panel {
+    background-color: #1f2937;
+    border: 1px solid #374151;
+    border-radius: 10px;
+    padding: 24px;
+    margin-bottom: 20px;
+}
+
+.panel h2 {
+    font-size: 18px;
+    margin: 0 0 20px;
+}
+
+label {
+    display: block;
+    color: #d1d5db;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    background-color: #111827;
+    color: white;
+    border: 1px solid #4b5563;
+    border-radius: 6px;
+}
+
+input:focus {
+    outline: 2px solid #3b82f6;
+}
+
+input:disabled {
+    color: #9ca3af;
+}
+
+.buttons {
+    display: flex;
+    gap: 12px;
+    margin-top: 16px;
+}
+
+button {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+}
+
+.connect-button {
+    background-color: #2563eb;
+}
+
+.disconnect-button {
+    background-color: #4b5563;
+}
+
+.connect-button:hover:not(:disabled) {
+    background-color: #1d4ed8;
+}
+
+.disconnect-button:hover:not(:disabled) {
+    background-color: #374151;
+}
+
+button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+.status {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.status p {
+    margin: 0;
+}
+
+.status-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.offline {
+    background-color: #9ca3af;
+}
+
+.online {
+    background-color: #22c55e;
+}
+
+.error {
+    background-color: #ef4444;
+}
+
+.device-info {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 0;
+    border-bottom: 1px solid #374151;
+}
+
+.device-info:last-child {
+    border-bottom: none;
+}
+
+.run-text {
+    color: #22c55e;
+}
+
+.history-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.history-heading h2 {
+    margin: 0;
+}
+
+.clear-button {
+    flex: none;
+    background-color: #4b5563;
+    font-size: 12px;
+    padding: 8px 12px;
+}
+
+.history-item {
+    display: flex;
+    gap: 15px;
+    padding: 12px 0;
+    border-bottom: 1px solid #374151;
+}
+
+.history-item:last-child {
+    border-bottom: none;
+}
+
+.history-time {
+    color: #9ca3af;
+    font-size: 12px;
+    padding-top: 2px;
+}
+
+.history-details {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.history-details p {
+    margin: 0 0 5px;
+}
+
+.history-details span {
+    font-size: 13px;
+}
+
+.history-online {
+    color: #22c55e;
+}
+
+.history-error {
+    color: #ef4444;
+}
+
+.history-offline {
+    color: #9ca3af;
+}
+
+.empty-history {
+    color: #9ca3af;
+    font-size: 14px;
+}
