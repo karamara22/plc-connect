@@ -18,7 +18,7 @@ function App() {
     const [errorMessage, setErrorMessage] = useState<string>('')
     const [cycleCounter, setCycleCounter] = useState<number>(0)
     const [history, setHistory] = useState<HistoryEntry[]>([])
-
+    //uptade the counter while PLC is online 
     useEffect(() => {
         if (connectionStatus === 'online') {
             const timer = setInterval(() => {
@@ -28,7 +28,7 @@ function App() {
             return () => clearInterval(timer)
         }
     }, [connectionStatus])
-
+    //check if the IP address is valid
     function isValidIp(ip: string) {
         const parts = ip.split('.')
 
@@ -74,7 +74,7 @@ function App() {
                 message: message,
                 status: status
             }
-
+            //keep only the last 5 events
             return [entry, ...previous].slice(0, 5)
         })
     }
@@ -84,7 +84,7 @@ function App() {
         setConnectionStatus('error')
         addHistory(ip, message, 'error')
     }
-
+    //simulate the PLC connection
     function connectToPlc() {
         const ip = ipAddress.trim()
 
